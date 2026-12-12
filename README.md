@@ -2,7 +2,7 @@
 
 # Hi, I'm Ismail Shah 👋
 
-### Full-Stack & Backend Developer | C# • SQL Server • JavaScript • AI-Powered Web Apps
+### Full-Stack & Backend Developer | C# • SQL Server • JavaScript • Stack-Agnostic AI-Powered Web & App Builder
 
 [![Email](https://img.shields.io/badge/Email-cyborn2k7%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cyborn2k7@gmail.com)
 <!-- Uncomment and update once your LinkedIn profile is ready:
@@ -16,31 +16,41 @@
 
 ### About Me
 
-I'm a **2nd-year Software Engineering / CS student** with **2+ years of hands-on coding experience** building responsive full-stack web applications, database-driven systems, and AI-integrated products.
+I'm a **2nd-year Software Engineering / CS student** with **2+ years of hands-on coding experience** building responsive full-stack web applications, mobile/desktop apps, database-driven systems, and AI-integrated products.
 
 - **Core Focus:** Backend architecture, relational database design, clean RESTful APIs, and responsive user interfaces.
-- **How I Work:** I pair strong fundamentals in **C#, SQL Server, JavaScript, and Web Standards** with **AI-accelerated full-stack engineering** and rapid debugging—allowing me to learn new stacks fast and ship reliable features quickly.
+- **Stack-Agnostic Builder:** Beyond my core hands-on stack (**C#, SQL Server, JavaScript, HTML5, CSS3, jQuery, XML**), I build, debug, and ship **web and mobile apps in any language or framework** using **AI-accelerated engineering** workflows.
+- **Problem Solver:** Strong at diagnosing bugs, integrating APIs, and picking up unfamiliar codebases quickly to deliver production-ready features.
 - **Currently Seeking:** **Junior Full-Stack / Backend Developer** roles, **Software Engineering Internships**, and **Freelance** projects.
 - **Reach Me:** [ismailalishah2007@gmail.com](mailto:ismailalishah2007@gmail.com)
 
 ---
 
-### Tech Stack
+### Tech Stack & Capabilities
 
-**Backend & Databases**
+**Core Hands-On Stack — Backend & Databases**
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![XML](https://img.shields.io/badge/XML-005FAD?style=for-the-badge&logo=xml&logoColor=white)
 
-**Frontend**
+**Core Hands-On Stack — Frontend**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
 
-**Tools & Engineering Workflow**
+**Stack-Agnostic & AI-Accelerated Engineering**
+
+![AI-Assisted Dev](https://img.shields.io/badge/AI--Assisted%20Dev-6D28D9?style=for-the-badge&logo=openai&logoColor=white)
+![Web & Mobile Apps](https://img.shields.io/badge/Web%20%26%20Mobile%20Apps-0F766E?style=for-the-badge)
+![Any Modern Stack](https://img.shields.io/badge/Any%20Modern%20Stack-2563EB?style=for-the-badge)
+![Rapid Debugging & Shipping](https://img.shields.io/badge/Rapid%20Debugging%20%26%20Shipping-DC2626?style=for-the-badge)
+
+> *Able to architect, build, debug, and deploy full-stack web & app solutions across any language or framework using AI-assisted workflows.*
+
+**Tools & Workflow**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
